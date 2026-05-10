@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Woosung | Developer & Creator</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <div class="nav__logo">
+      <span class="nav__logo-bracket">&lt;</span>WS<span class="nav__logo-bracket">/&gt;</span>
+    </div>
+    <ul class="nav__links">
+      <li><a href="#about" class="nav__link">소개</a></li>
+      <li><a href="#skills" class="nav__link">스킬</a></li>
+      <li><a href="#projects" class="nav__link">프로젝트</a></li>
+      <li><a href="#contact" class="nav__link">연락처</a></li>
+    </ul>
+    <button class="nav__toggle" id="navToggle" aria-label="메뉴 열기">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <canvas class="hero__canvas" id="heroCanvas"></canvas>
+    <div class="hero__content">
+      <p class="hero__greeting">안녕하세요, 저는</p>
+      <h1 class="hero__name">
+        <span class="hero__name-text">Woosung</span>
+      </h1>
+      <div class="hero__typewriter">
+        <span class="hero__typewriter-text" id="typewriterText"></span>
+        <span class="hero__cursor">|</span>
+      </div>
+      <p class="hero__description">
+        사용자 경험을 최우선으로 생각하는 개발자입니다.<br />
+        코드 한 줄 한 줄에 가치를 담습니다.
+      </p>
+      <div class="hero__cta">
+        <a href="#projects" class="btn btn--primary">프로젝트 보기</a>
+        <a href="#contact" class="btn btn--outline">연락하기</a>
+      </div>
+    </div>
+    <div class="hero__scroll-indicator">
+      <div class="hero__scroll-mouse">
+        <div class="hero__scroll-wheel"></div>
+      </div>
+      <span>스크롤</span>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__tag">// 소개</span>
+        <h2 class="section__title">About Me</h2>
+      </div>
+      <div class="about__grid">
+        <div class="about__image-wrap">
+          <div class="about__image">
+            <div class="about__avatar">
+              <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="100" cy="80" r="45" fill="#6366f1"/>
+                <ellipse cx="100" cy="185" rx="70" ry="50" fill="#6366f1"/>
+                <circle cx="100" cy="80" r="40" fill="#818cf8"/>
+                <circle cx="84" cy="73" r="5" fill="#1e1b4b"/>
+                <circle cx="116" cy="73" r="5" fill="#1e1b4b"/>
+                <path d="M 85 95 Q 100 108 115 95" stroke="#1e1b4b" stroke-width="3" fill="none" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="about__image-glow"></div>
+          </div>
+          <div class="about__stats">
+            <div class="about__stat">
+              <span class="about__stat-number" data-target="3">0</span>
+              <span class="about__stat-label">년 경력</span>
+            </div>
+            <div class="about__stat">
+              <span class="about__stat-number" data-target="20">0</span>
+              <span class="about__stat-label">+ 프로젝트</span>
+            </div>
+            <div class="about__stat">
+              <span class="about__stat-number" data-target="10">0</span>
+              <span class="about__stat-label">+ 클라이언트</span>
+            </div>
+          </div>
+        </div>
+        <div class="about__content">
+          <h3 class="about__subtitle">풀스택 개발자 & 크리에이터</h3>
+          <p class="about__text">
+            안녕하세요! 저는 <strong>Woosung</strong>입니다. 웹 개발에 열정을 가진 개발자로,
+            사용자 중심의 인터페이스 설계와 성능 최적화에 관심이 많습니다.
+          </p>
+          <p class="about__text">
+            최신 기술 트렌드를 지속적으로 학습하며, 팀과의 협업을 통해 더 나은 결과물을
+            만들어 내는 것을 즐깁니다. 복잡한 문제를 창의적으로 해결하는 것이 저의 강점입니다.
+          </p>
+          <div class="about__tags">
+            <span class="tag">🎯 목표 지향적</span>
+            <span class="tag">🤝 팀 플레이어</span>
+            <span class="tag">📚 지속 학습</span>
+            <span class="tag">🚀 성능 최적화</span>
+          </div>
+          <a href="#contact" class="btn btn--primary about__cta">함께 일해요</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section class="skills section" id="skills">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__tag">// 스킬</span>
+        <h2 class="section__title">Tech Stack</h2>
+      </div>
+      <div class="skills__grid">
+        <div class="skill-card" data-aos="fade-up">
+          <div class="skill-card__icon skill-card__icon--frontend">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17.25 6.75L22.5 12l-5.25 5.25m-10.5 0L1.5 12l5.25-5.25m7.5-3l-4.5 16.5"/></svg>
+          </div>
+          <h3 class="skill-card__title">Frontend</h3>
+          <ul class="skill-card__list">
+            <li class="skill-item">
+              <span class="skill-item__name">React / Next.js</span>
+              <div class="skill-item__bar"><div class="skill-item__fill" data-width="92"></div></div>
+            </li>
+            <li class="skill-item">
+              <span class="skill-item__name">TypeScript</span>
+              <div class="skill-item__bar"><div class="skill-item__fill" data-width="88"></div></div>
+            </li>
+            <li class="skill-item">
+              <span class="skill-item__name">CSS / Tailwind</span>
+              <div class="skill-item__bar"><div class="skill-item__fill" data-width="90"></div></div>
+            </li>
+            <li class="skill-item">
+              <span class="skill-item__name">Vue.js</span>
+              <div class="skill-item__bar"><div class="skill-item__fill" data-width="75"></div></div>
+            </li>
+          </ul>
+        </div>
+        <div class="skill-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="skill-card__icon skill-card__icon--backend">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+          </div>
+          <h3 class="skill-card__title">Backend</h3>
+          <ul class="skill-card__list">
+            <li class="skill-item">
+              <span class="skill-item__name">Node.js / Express</span>
+              <div class="skill-item__bar"><div class="skill-item__fill" data-width="85"></div></div>
+            </li>
+            <li class="skill-item">
+              <span class="skill-item__name">Python / FastAPI</span>
+              <div class="skill-item__bar"><div class="skill-item__fill" data-width="80"></div></div>
+            </li>
+            <li class="skill-item">
+              <span class="skill-item__name">PostgreSQL / MongoDB</span>
+              <div class="skill-item__bar"><div class="skill-item__fill" data-width="83"></div></div>
+            </li>
+            <li class="skill-item">
+              <span class="skill-item__name">REST API / GraphQL</span>
+              <div class="skill-item__bar"><div class="skill-item__fill" data-width="87"></div></div>
+            </li>
+          </ul>
+        </div>
+        <div class="skill-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="skill-card__icon skill-card__icon--devops">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 6V2m0 20v-4M4.93 4.93L7.76 7.76m8.48 8.48 2.83 2.83M2 12h4m12 0h4M4.93 19.07l2.83-2.83m8.48-8.48 2.83-2.83"/></svg>
+          </div>
+          <h3 class="skill-card__title">DevOps & Tools</h3>
+          <ul class="skill-card__list">
+            <li class="skill-item">
+              <span class="skill-item__name">Docker / Kubernetes</span>
+              <div class="skill-item__bar"><div class="skill-item__fill" data-width="78"></div></div>
+            </li>
+            <li class="skill-item">
+              <span class="skill-item__name">AWS / GCP</span>
+              <div class="skill-item__bar"><div class="skill-item__fill" data-width="72"></div></div>
+            </li>
+            <li class="skill-item">
+              <span class="skill-item__name">Git / GitHub Actions</span>
+              <div class="skill-item__bar"><div class="skill-item__fill" data-width="90"></div></div>
+            </li>
+            <li class="skill-item">
+              <span class="skill-item__name">Linux / Bash</span>
+              <div class="skill-item__bar"><div class="skill-item__fill" data-width="80"></div></div>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Tech Badges -->
+      <div class="tech-badges">
+        <div class="tech-badge">React</div>
+        <div class="tech-badge">Next.js</div>
+        <div class="tech-badge">TypeScript</div>
+        <div class="tech-badge">Node.js</div>
+        <div class="tech-badge">Python</div>
+        <div class="tech-badge">Docker</div>
+        <div class="tech-badge">PostgreSQL</div>
+        <div class="tech-badge">MongoDB</div>
+        <div class="tech-badge">AWS</div>
+        <div class="tech-badge">GraphQL</div>
+        <div class="tech-badge">Tailwind CSS</div>
+        <div class="tech-badge">Git</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="projects section" id="projects">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__tag">// 프로젝트</span>
+        <h2 class="section__title">Featured Projects</h2>
+      </div>
+      <div class="projects__grid">
+
+        <article class="project-card project-card--featured">
+          <div class="project-card__header">
+            <div class="project-card__icon">🛒</div>
+            <div class="project-card__links">
+              <a href="#" class="project-card__link" title="GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.17 6.839 9.49.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.464-1.11-1.464-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.578 9.578 0 0112 6.836c.85.004 1.705.114 2.504.336 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.202 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.741 0 .267.18.578.688.48C19.138 20.167 22 16.418 22 12c0-5.523-4.477-10-10-10z"/></svg>
+              </a>
+              <a href="#" class="project-card__link" title="Live Demo">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-card__title">E-Commerce Platform</h3>
+          <p class="project-card__description">
+            Next.js와 Stripe를 활용한 풀스택 이커머스 플랫폼. 실시간 재고 관리,
+            결제 시스템, 관리자 대시보드를 포함한 완전한 쇼핑몰 솔루션입니다.
+          </p>
+          <div class="project-card__tech">
+            <span>Next.js</span><span>TypeScript</span><span>PostgreSQL</span><span>Stripe</span>
+          </div>
+          <div class="project-card__badge">Featured</div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-card__header">
+            <div class="project-card__icon">💬</div>
+            <div class="project-card__links">
+              <a href="#" class="project-card__link" title="GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.17 6.839 9.49.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.464-1.11-1.464-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.578 9.578 0 0112 6.836c.85.004 1.705.114 2.504.336 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.202 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.741 0 .267.18.578.688.48C19.138 20.167 22 16.418 22 12c0-5.523-4.477-10-10-10z"/></svg>
+              </a>
+              <a href="#" class="project-card__link" title="Live Demo">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-card__title">Real-time Chat App</h3>
+          <p class="project-card__description">
+            WebSocket 기반 실시간 채팅 애플리케이션. 다중 채널, 파일 공유,
+            이모지 반응 기능을 지원합니다.
+          </p>
+          <div class="project-card__tech">
+            <span>React</span><span>Socket.io</span><span>Node.js</span><span>MongoDB</span>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-card__header">
+            <div class="project-card__icon">📊</div>
+            <div class="project-card__links">
+              <a href="#" class="project-card__link" title="GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.17 6.839 9.49.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.464-1.11-1.464-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.578 9.578 0 0112 6.836c.85.004 1.705.114 2.504.336 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.202 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.741 0 .267.18.578.688.48C19.138 20.167 22 16.418 22 12c0-5.523-4.477-10-10-10z"/></svg>
+              </a>
+              <a href="#" class="project-card__link" title="Live Demo">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-card__title">Analytics Dashboard</h3>
+          <p class="project-card__description">
+            데이터 시각화 대시보드. D3.js와 Chart.js를 활용하여 복잡한 데이터를
+            직관적인 차트와 그래프로 표현합니다.
+          </p>
+          <div class="project-card__tech">
+            <span>Vue.js</span><span>D3.js</span><span>Python</span><span>FastAPI</span>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-card__header">
+            <div class="project-card__icon">🤖</div>
+            <div class="project-card__links">
+              <a href="#" class="project-card__link" title="GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.17 6.839 9.49.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.464-1.11-1.464-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.578 9.578 0 0112 6.836c.85.004 1.705.114 2.504.336 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.202 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.741 0 .267.18.578.688.48C19.138 20.167 22 16.418 22 12c0-5.523-4.477-10-10-10z"/></svg>
+              </a>
+              <a href="#" class="project-card__link" title="Live Demo">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-card__title">AI Chatbot Service</h3>
+          <p class="project-card__description">
+            OpenAI API를 활용한 AI 챗봇 서비스. 커스텀 프롬프트 엔지니어링과
+            대화 컨텍스트 관리 기능을 포함합니다.
+          </p>
+          <div class="project-card__tech">
+            <span>Next.js</span><span>OpenAI</span><span>Prisma</span><span>Vercel</span>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__tag">// 연락처</span>
+        <h2 class="section__title">Get In Touch</h2>
+      </div>
+      <div class="contact__grid">
+        <div class="contact__info">
+          <p class="contact__intro">
+            새로운 프로젝트나 협업 기회에 항상 열려 있습니다.<br />
+            편하게 연락 주세요!
+          </p>
+          <div class="contact__items">
+            <a href="mailto:woosung@example.com" class="contact__item">
+              <div class="contact__item-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75"/></svg>
+              </div>
+              <div>
+                <span class="contact__item-label">이메일</span>
+                <span class="contact__item-value">woosung@example.com</span>
+              </div>
+            </a>
+            <a href="https://github.com/woosung74" class="contact__item">
+              <div class="contact__item-icon">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.17 6.839 9.49.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.464-1.11-1.464-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.578 9.578 0 0112 6.836c.85.004 1.705.114 2.504.336 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.202 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.741 0 .267.18.578.688.48C19.138 20.167 22 16.418 22 12c0-5.523-4.477-10-10-10z"/></svg>
+              </div>
+              <div>
+                <span class="contact__item-label">GitHub</span>
+                <span class="contact__item-value">@woosung74</span>
+              </div>
+            </a>
+            <a href="#" class="contact__item">
+              <div class="contact__item-icon">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+              </div>
+              <div>
+                <span class="contact__item-label">LinkedIn</span>
+                <span class="contact__item-value">Woosung</span>
+              </div>
+            </a>
+          </div>
+        </div>
+        <form class="contact__form" id="contactForm">
+          <div class="form__group">
+            <label class="form__label" for="name">이름</label>
+            <input class="form__input" type="text" id="name" name="name" placeholder="홍길동" required />
+          </div>
+          <div class="form__group">
+            <label class="form__label" for="email">이메일</label>
+            <input class="form__input" type="email" id="email" name="email" placeholder="example@email.com" required />
+          </div>
+          <div class="form__group">
+            <label class="form__label" for="message">메시지</label>
+            <textarea class="form__textarea" id="message" name="message" placeholder="안녕하세요! 협업을 제안드리고 싶어요..." rows="5" required></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><path d="M22 2L11 13M22 2L15 22 11 13 2 9l20-7z"/></svg>
+            메시지 보내기
+          </button>
+          <p class="form__success" id="formSuccess">메시지가 전송되었습니다! 빠른 시일 내 답변 드리겠습니다.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__content">
+        <p class="footer__text">
+          Designed & Built by <span class="footer__name">Woosung</span>
+        </p>
+        <p class="footer__copy">© 2026 Woosung. All rights reserved.</p>
+      </div>
+      <div class="footer__socials">
+        <a href="https://github.com/woosung74" class="footer__social" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.17 6.839 9.49.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.464-1.11-1.464-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.578 9.578 0 0112 6.836c.85.004 1.705.114 2.504.336 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.202 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.741 0 .267.18.578.688.48C19.138 20.167 22 16.418 22 12c0-5.523-4.477-10-10-10z"/></svg>
+        </a>
+        <a href="#" class="footer__social" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
